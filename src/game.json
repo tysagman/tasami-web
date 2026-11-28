@@ -1,10 +1,16 @@
 {
- "v": 869,
+ "v": 870,
  "version": "1.00",
  "quests": 220,
  "chapters": 6,
  "languages": 7,
  "changes": [
+  {
+   "v": 870,
+   "d": "2026-11-28",
+   "tr": "Dağ evinin üst katından artık rahatça inilir. Havuzda kenarın dışına yüzülmez. Hasan Dede'nin tarlasında römork dolunca traktör durmaz, ürün ambara ve çantaya gider; römorktaki tohumla da ekilir.",
+   "en": "You can now easily go down from the mountain house's upper floor. You can no longer swim outside the pool edge. On Grandpa Hasan's field the tractor keeps going when the trailer is full; produce goes to the barn and bag, and seeds in the trailer are used for planting."
+  },
   {
    "v": 869,
    "d": "2026-11-27",
@@ -16,12 +22,6 @@
    "d": "2026-11-27",
    "tr": "🔒 Ana menüye Gizlilik ve KVKK aydınlatma metni bağlantısı eklendi; gizlilik politikası güncellendi.",
    "en": "🔒 Added a privacy and data notice link to the main menu; privacy policy updated."
-  },
-  {
-   "v": 867,
-   "d": "2026-11-26",
-   "tr": "Kamyon seferi: «50 kg tulum ya da keçi peyniri gönder» görevinde peynir artık kamyon yükü ekranında çıkıyor; çantadaki peynir de yüklenebiliyor.",
-   "en": "Truck runs: in the «send 50 kg tulum or goat cheese» quest the cheese now appears on the truck load screen; cheese in your bag can be loaded too."
   }
  ]
 }
