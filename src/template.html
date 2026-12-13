@@ -27,11 +27,12 @@
 <meta name="twitter:image" content="https://tasami.com.tr/assets/img/oyun/baslik-og.jpg">
 <meta name="theme-color" content="#000000">
 {{icons}}
-<link rel="preload" as="image" href="{{b}}assets/img/oyun/genel.webp" imagesrcset="{{b}}assets/img/oyun/genel-k.webp 960w, {{b}}assets/img/oyun/genel.webp 1920w" imagesizes="100vw">
+<link rel="preload" as="image" href="{{b}}assets/img/oyun/u-gunbatimi.webp" imagesrcset="{{b}}assets/img/oyun/u-gunbatimi-k.webp 960w, {{b}}assets/img/oyun/u-gunbatimi.webp 1920w" imagesizes="100vw">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{b}}assets/site.css">
+<link rel="stylesheet" href="{{b}}assets/unity.css">
 <script>(function(c){c.add('js');try{if(!sessionStorage.getItem('tsm-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('intro-on')}catch(e){}})(document.documentElement.classList)</script>
 <script type="application/ld+json">{{ld}}</script>
 {{analytics}}
@@ -56,7 +57,6 @@
   <section class="hero" id="oyun">
     <div class="hero-media" aria-hidden="true">
       {{hero_img}}
-      <video class="hero-video" muted loop playsinline preload="none" data-src="{{b}}assets/video/hero.mp4?v=1030"></video>
     </div>
     <div class="hero-shade" aria-hidden="true"></div>
     <canvas class="hero-fx" aria-hidden="true"></canvas>
@@ -77,10 +77,20 @@
     <div class="wrap stats-in">{{stats}}</div>
   </section>
 
-  <section class="dev-band" id="unity" aria-label="{{dev_k}}">
-    <div class="wrap dev reveal">
-      <div class="dev-head"><p class="kicker">{{dev_k}}</p><h2>{{dev_h}}</h2></div>
-      <div class="dev-body"><p>{{dev_p}}</p><ul class="tags">{{dev_tags}}</ul></div>
+  <section class="u" id="unity" aria-labelledby="u-h">
+    <div class="u-glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="u-top">
+        <div class="sec-head reveal"><p class="kicker">{{u_k}}</p><h2 id="u-h">{{u_h}}</h2><p class="sub">{{u_sub}}</p></div>
+        <div class="cd reveal" data-launch="{{u_launch}}" data-live="{{u_live}}">
+          <p class="cd-t">{{u_cd}}</p>
+          <div class="cd-row">{{u_cdrow}}</div>
+          <p class="cd-d"><i></i>{{u_date}}</p>
+        </div>
+      </div>
+      {{u_cmp}}
+      <p class="cmp-hint">↔ {{u_drag}}</p>
+      <ul class="u-grid">{{u_feats}}</ul>
     </div>
   </section>
 
@@ -123,7 +133,7 @@
       <div class="sec-head center reveal"><p class="kicker">{{tr_k}}</p><h2 data-grow>{{game}}</h2></div>
       <div class="video-frame reveal">
         <button class="vf-play" type="button" aria-label="{{play_tr}}"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></span><b>{{play_tr}}</b></button>
-        <video playsinline preload="none" poster="{{b}}assets/img/oyun/genel.webp">
+        <video playsinline preload="none" poster="{{b}}assets/img/oyun/u-gol.webp">
           <source src="{{b}}assets/video/{{trailer}}" type="video/mp4">
         </video>
       </div>
@@ -219,5 +229,6 @@
 <script src="{{b}}assets/rise.js" defer></script>
 <script src="{{b}}assets/site.js" defer></script>
 <script src="{{b}}assets/extra.js" defer></script>
+<script src="{{b}}assets/unity.js" defer></script>
 </body>
 </html>

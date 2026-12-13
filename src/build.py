@@ -31,36 +31,46 @@ VERSION = GAME["version"]
 
 # (görsel, TR başlık, EN başlık) — galeri sırası
 GALLERY = [
-    ("genel", "Hazar Gölü kıyısında köy ve çiftlik", "Village and farm on the shores of Lake Hazar"),
-    ("koy-meydani", "Köy meydanı", "The village square"),
-    ("meralar", "İnek ahırı, koyun ağılı ve keçi ağılı", "Cow barn, sheepfold and goat pen"),
-    ("fabrikalar", "Fabrikalar", "Factories"),
-    ("koy-ve-sanayi", "Köy ve sanayi", "Village and industry"),
-    ("gece", "Gece meydan", "The square at night"),
-    ("iskele", "İskele", "The pier"),
-    ("kuzey-diyari", "Kuzey Diyarı · Çamlıbel", "The Northlands · Çamlıbel"),
-    ("sehir", "Elazığ şehri", "The city of Elazığ"),
-    ("batik-sehir", "Hazar Gölü'nün dibindeki Batık Şehir", "The sunken city on the bed of Lake Hazar"),
-    ("kovan", "Arı kovanları ve bahçe", "Beehives and the garden"),
-    ("kamp-atesi", "Akşam kamp ateşi", "An evening campfire"),
-    ("ciftlik-evi", "Dedenin çiftliği", "Grandpa's farm"),
-    # köyün ibadethanesi oyuncunun bölgesine göre değişir (oyunda FAITHS)
-    ("cami", "Köyün ibadethanesi · cami", "The village place of worship · mosque"),
-    ("kilise", "Köyün ibadethanesi · kilise", "The village place of worship · church"),
-    ("sinagog", "Köyün ibadethanesi · sinagog", "The village place of worship · synagogue"),
-    ("gol-kiyisi", "Göl kıyısı", "The lakeshore"),
+    ("u-gunbatimi", "Hazar Gölü'nde gün batımı", "Sunset over Lake Hazar"),
+    ("u-meydan", "Sivrice köy meydanı", "Sivrice village square"),
+    ("u-gol", "Göl kıyısındaki köy", "The village on the lakeshore"),
+    ("u-akpinar", "Akpınar'da pazar günü", "Market day in Akpınar"),
+    ("u-ahir", "Çiftlik, sera ve çayır", "Farm, greenhouse and meadow"),
+    ("u-gece", "Gece meydan", "The square at night"),
+    ("u-camlibel", "Kuzey Diyarı · Çamlıbel", "The Northlands · Çamlıbel"),
+    ("u-iskele", "İskele ve göl kıyısı", "The pier and the lakeshore"),
+    ("u-sehir", "Elazığ şehri", "The city of Elazığ"),
+    ("u-cayir", "Cami, çayır ve köy yolu", "Mosque, meadow and village road"),
+    ("u-tarla", "Köy ve meyve bahçeleri", "The village and its orchards"),
+    ("u-kartal", "Kartal tepesi", "Eagle hill"),
+    ("u-konak", "Dedenin taş konağı", "Grandpa's stone mansion"),
 ]
 
 # görsellerin alt metinleri (galeri başlıkları + galeride olmayanlar)
 SCENE = {n: (tr, en) for n, tr, en in GALLERY}
-SCENE["inek-merasi"] = ("İnek merası ve ahır", "The cow pasture and barn")
+SCENE["fabrikalar"] = ("Fabrikalar", "Factories")
+SCENE["genel"] = ("Hazar Gölü kıyısında köy ve çiftlik", "Village and farm on the shores of Lake Hazar")
 
-CHAPTER_IMG = ["ciftlik-evi", "inek-merasi", "kuzey-diyari", "fabrikalar", "sehir", "genel"]
+CHAPTER_IMG = ["u-ahir", "u-tarla", "u-camlibel", "fabrikalar", "u-sehir", "u-konak"]
 # journey map over genel.webp (viewBox 1600x900): pin of each chapter and where its photo card floats (% of the map)
 JMAP_PINS = [(416, 477), (704, 572), (624, 342), (1290, 640), (1408, 351), (1158, 414)]
 JMAP_CARDS = [(11, 30), (40, 87), (29, 11), (84, 88), (89, 12), (61, 12)]
-JMAP_THUMB = ["ciftlik-evi", "inek-merasi", "kuzey-diyari", "fabrikalar", "iskele", "koy-ve-sanayi"]
-FEATURE_IMG = ["ciftlik-evi", "meralar", "koy-meydani", "fabrikalar", "batik-sehir", "gece"]
+JMAP_THUMB = ["u-ahir", "u-tarla", "u-camlibel", "fabrikalar", "u-iskele", "u-konak"]
+# Unity bölümü: önce/sonra karşılaştırması (eski web görüntüsü, Unity görüntüsü) ve yayın anı (TR saati)
+UNITY_BEFORE = "koy-meydani"
+UNITY_AFTER = "u-meydan"
+UNITY_LAUNCH = "2026-12-18T00:00:00+03:00"
+U_ICONS = {
+    "sun": '<circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/>',
+    "run": '<circle cx="14.5" cy="4" r="2"/><path d="M7 21l3.5-6 3 2.5V22M5 11.5l3.5-3.5 4.5 1 2.5 3.5 3 .5M10.5 15l2-6"/>',
+    "door": '<path d="M5 21.5V3.5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v18M2.5 21.5h19"/><circle cx="15" cy="12.5" r="1"/>',
+    "wave": '<path d="M2 8c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0M2 13c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0M2 18c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0"/>',
+    "snow": '<path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 3.5l3 2 3-2M9 20.5l3-2 3 2"/>',
+    "chip": '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M10 10h4v4h-4z"/>',
+    "tractor": '<circle cx="7" cy="16.5" r="4"/><circle cx="18.5" cy="18" r="2.5"/><path d="M4 12.5V6h7l2 6h6.5v4M11 6v6.5M16 18h-5"/>',
+    "sync": '<path d="M20 11a8 8 0 0 0-14.3-4.9L3.5 8.5M4 13a8 8 0 0 0 14.3 4.9l2.2-2.4M3.5 3.5v5h5M20.5 20.5v-5h-5"/>',
+}
+FEATURE_IMG = ["u-ahir", "u-cayir", "u-meydan", "u-sehir", "u-gol", "u-gece"]
 
 T = {
     "tr": {
@@ -70,14 +80,14 @@ T = {
         "desc": "Toprağın Mirası: Hazar Gölü kıyısında dedenden kalan toprakta çiftlik, köy ve fabrika kurduğun 3D çok oyunculu yaşam oyunu. Şimdi Google Play'de.",
         "locale": "tr_TR", "other_locale": "en_US",
         "og_alt": "Toprağın Mirası oyun logosu",
-        "nav": ["Oyun", "Hikâye", "Özellikler", "Görüntüler", "İndir", "Stüdyo"],
+        "nav": ["Oyun", "Unity", "Hikâye", "Özellikler", "Görüntüler", "İndir", "Stüdyo"],
         "menu": "Menü", "foot_site": "Site", "foot_legal": "Yasal", "foot_contact": "İletişim", "other_lang_code": "en",
-        "kicker": "Tasami'nin ilk oyunu",
+        "kicker": "Unity ile yeniden doğdu",
         "game": "Toprağın Mirası",
         "tagline": "Dedenden kalan toprağa boş elle gel. Çiftliğini kur, köyünü büyüt, fabrikalarını işlet ve Hazar Gölü kıyısında kendi mirasını bırak.",
         "cta_test": "Google Play'den indir",
         "cta_watch": "Fragmanı izle",
-        "badge": f"Sürüm {VERSION} · Google Play'de yayında · Unity sürümü 18 Aralık'ta yayında",
+        "badge": "Unity sürümü 18 Aralık Cuma Google Play'de",
         "scroll": "Keşfet",
         "presents": "sunar", "skip": "Geç", "yt_btn": "YouTube'da izle", "upd_k": "Oyunla eş zamanlı", "upd_h": "Son güncellemeler", "upd_v": "Sürüm", "slogan": "Topraktan Sanayiye",
         "trailer": "toprak-mirasi-fragman.mp4?v=1030",
@@ -101,6 +111,21 @@ T = {
             ("Yollar ve Limanlar", "Kamyon filosu ve ihracat gemileriyle Demirkol AŞ'ye karşı Pazar Savaşı: Elazığ, Malatya, Diyarbakır, İstanbul Gıda Fuarı ve kendi markan."),
             ("Miras", "Demirkol AŞ'yi devral: köylülerden pay topla, ihaleye gir, yönetim kurulunu yönet; sonunda Hasan Dede'nin son mektubu."),
         ],
+        "u_k": "Yeni motor · Unity", "u_h": "Toprağın Mirası, Unity ile yeniden doğdu",
+        "u_sub": "Aynı hikâye, aynı köy, bambaşka bir dünya. Oyunu Unity oyun motorunda baştan kurduk: gerçek ışık ve gölge, canlı karakterler, içine girebildiğin binalar ve telefonuna göre ayarlanan grafikler.",
+        "u_cd": "Unity sürümünün yayınına", "u_cd_units": ["gün", "saat", "dakika", "saniye"], "u_live": "Unity sürümü yayında!",
+        "u_date": "18 Aralık Cuma · Google Play",
+        "u_before": "Eski sürüm", "u_after": "Unity sürümü", "u_drag": "Kaydır ve farkı gör",
+        "u_feats": [
+            ("sun", "Gerçek ışık ve gölge", "Güneş gün boyunca yol alır, gölgeler uzayıp kısalır; akşam olunca köyün lambaları yanar."),
+            ("run", "Canlı karakterler", "Hareket yakalama animasyonlarıyla yürüyen, koşan, odun kesen, kazma vuran karakterler."),
+            ("door", "İçine girilen binalar", "Evin, dedenin konağı, kafe, banka, hastane, fabrikalar ve ibadethaneler: kapıdan gir, içini gez."),
+            ("wave", "Akan su", "Dere yamaçtan göle akar, yaklaştıkça suyun sesini duyarsın."),
+            ("snow", "Hava ve mevsim", "Yağmur, kar ve sis; kışın tarlalar beyaza bürünür, göl buz tutar."),
+            ("chip", "Telefonuna göre ayar", "Oyun telefonunun gücünü tanır, grafikleri ona göre ayarlar: güçlü telefonda göz alıcı, giriş seviyesinde akıcı."),
+            ("tractor", "Gerçek fizik", "Traktör, araba ve atınla yollarda, tarlalarda, yamaçlarda gerçekçi bir sürüş."),
+            ("sync", "Oyunun içinden güncelleme", "Küçük yenilikler ve düzeltmeler mağazaya gitmeden, oyunu açtığında gelir."),
+        ],
         "feat_k": "Özellikler", "feat_h": "Yaşayan bir dünya",
         "feats": [
             ("Sıfırdan bir çiftlik", "Buğday, arpa, mısır, ayçiçeği, şeker pancarı ya da pamuk ek; sula, hasat et, zeytinlik kurup fidan dik. Ahır, kümes, sera, sulama kanalı ve güneş panelleriyle çiftliğini adım adım büyüt; evini, tarlanı, ahırını istediğin yere yerleştir. Traktörüne pulluk, mibzer ya da biçer tak; kendi çiftlik mağazanı aç, köylüler ve turistler gelip alışveriş yapsın. Ürününü ambarda sakla, mevsiminde sat: hasatta ucuzlar, kışın değerlenir; süt ve balık ise çabuk bozulur. Çiftlik büyüyünce iş ilanı ver, gelen CV'leri incele, maaşını pazarlık edip bir kâhya tut: günlük işleri o halletsin.", ["Tarla ve sera", "Serbest yerleşim", "Güneş paneli"]),
@@ -110,14 +135,14 @@ T = {
             ("Göl ve doğa", "Hazar Gölü'nde balık tut: iri balık zor çekilir ama pahalı satılır; şanslıysan 100 kiloyu aşan Mersin balığı bile vurur. Kuzey yamacındaki şelaleyi, Mastar Dağı'nın batısındaki ormanları ve Güney ovasını keşfet; atını ıslıkla çağır, gölün dibindeki Batık Şehir'e dal, istediğin yerde kamp ateşi yak, yaşadığın bölgenin iklimini oyunda yaşa, mantar topla, kara kışa (tarlalar kar altında kalır, göl buz tutar, köy yolları kapanır), gölden taşıp köyü basan sele, kurtlara ve kümesine dadanan tilkiye, kartala hazırlıklı ol.", ["Balıkçılık", "Şelale", "Mevsimler"]),
             ("Birlikte oyna", "Arkadaşının köyünü ziyaret et, kooperatif kur, pazarda ticaret yap, bölge telsiziyle ve sesli aramayla konuş; İtibar, Altın, Görev ve Oyun süresi sıralamalarında yerini gör.", ["Kooperatif", "Pazar", "Telsiz"]),
         ],
-        "gal_k": "Görüntüler", "gal_h": "Oyundan kareler", "gal_sub": "Tümü oyunun içinden, gerçek görüntülerdir.",
+        "gal_k": "Görüntüler", "gal_h": "Oyundan kareler", "gal_sub": "Tümü Unity sürümünün içinden, gerçek görüntülerdir.",
         "tr_k": "Resmî fragman", "tr_h": "Toprağın Mirası'nı izle", "tr_note": "Oyun içinden çekilmiştir",
         "dev_k": "Geliştirme", "dev_h": "Unity sürümü 18 Aralık'ta yayında",
         "dev_p": "Toprağın Mirası'nın Unity oyun motoruyla geliştirdiğimiz sürümü 18 Aralık'ta yayında. O güne kadar oyunu Google Play'de oynamaya devam edebilirsin; en son yenilikleri aşağıdaki Son güncellemeler bölümünde görebilirsin.",
         "dev_tags": ["Unity", "18 Aralık", "Android · Google Play", "iOS yolda"],
         "keywords": "çiftlik oyunu, köy kurma oyunu, simülasyon, çok oyunculu, Android, Unity",
-        "t_k": "İndir", "t_h": "Toprağın Mirası yayında",
-        "t_sub": "Oyun Google Play'de herkese açık. Android telefonuna ya da tabletine indir, dedenden kalan toprağa bugün adım at.",
+        "t_k": "İndir", "t_h": "Unity sürümü 18 Aralık'ta",
+        "t_sub": "Toprağın Mirası Google Play'de. Unity ile baştan kurduğumuz yeni sürüm 18 Aralık Cuma günü yayında. Android telefonuna ya da tabletine indir, dedenden kalan toprağa adım at.",
         "t_and_h": "Google Play · Android",
         "t_and_p": "Toprağın Mirası'nı Google Play mağazasından indir.", "t_get": "Google Play'den indir", "t_ios_h": "App Store · iOS", "t_ios_p": "iPhone ve iPad sürümü üzerinde çalışıyoruz.", "t_soon": "Yakında",
         "about_k": "Stüdyo", "about_h": "Tasami hakkında",
@@ -142,14 +167,14 @@ T = {
         "desc": "Legacy of the Land: build a farm, a village and factories on your grandfather's land by Lake Hazar in this 3D multiplayer life sim. Out now on Google Play.",
         "locale": "en_US", "other_locale": "tr_TR",
         "og_alt": "Legacy of the Land game logo",
-        "nav": ["Game", "Story", "Features", "Screenshots", "Download", "Studio"],
+        "nav": ["Game", "Unity", "Story", "Features", "Screenshots", "Download", "Studio"],
         "menu": "Menu", "foot_site": "Site", "foot_legal": "Legal", "foot_contact": "Contact", "other_lang_code": "tr",
-        "kicker": "Tasami's first game",
+        "kicker": "Reborn in Unity",
         "game": "Legacy of the Land",
         "tagline": "Arrive empty-handed on the land your grandfather left you. Build your farm, grow your village, run your factories and leave your own legacy on the shores of Lake Hazar.",
         "cta_test": "Get it on Google Play",
         "cta_watch": "Watch the trailer",
-        "badge": f"Version {VERSION} · Out now on Google Play · Unity version launches December 18",
+        "badge": "Unity version on Google Play Friday, December 18",
         "scroll": "Explore",
         "presents": "presents", "skip": "Skip", "yt_btn": "Watch on YouTube", "upd_k": "Live from the game", "upd_h": "Latest updates", "upd_v": "Version", "slogan": "From Soil to Industry",
         "trailer": "legacy-of-the-land-trailer.mp4?v=1030",
@@ -173,6 +198,21 @@ T = {
             ("Roads and Harbours", "A market war with Demirkol Inc. fought with trucks and export ships: Elazığ, Malatya, Diyarbakır, the Istanbul Food Fair and your own brand."),
             ("Legacy", "Take over Demirkol Inc.: gather shares from villagers, bid in a sealed tender, run the board, and finally read Hasan Dede's last letter."),
         ],
+        "u_k": "New engine · Unity", "u_h": "Legacy of the Land, reborn in Unity",
+        "u_sub": "The same story, the same village, a whole new world. We rebuilt the game from the ground up in the Unity engine: real light and shadow, lifelike characters, buildings you can walk into and graphics that adapt to your phone.",
+        "u_cd": "Unity version launches in", "u_cd_units": ["days", "hours", "minutes", "seconds"], "u_live": "The Unity version is out now!",
+        "u_date": "Friday, December 18 · Google Play",
+        "u_before": "Old version", "u_after": "Unity version", "u_drag": "Drag to see the difference",
+        "u_feats": [
+            ("sun", "Real light and shadow", "The sun crosses the sky, shadows stretch and shrink, and the village lamps light up at dusk."),
+            ("run", "Lifelike characters", "Motion-captured animation for walking, running, chopping wood and swinging a pickaxe."),
+            ("door", "Buildings you can enter", "Your house, grandpa's mansion, the café, bank, hospital, factories and places of worship: walk through the door and look around."),
+            ("wave", "Flowing water", "The stream runs down the hillside into the lake, and you hear it as you get close."),
+            ("snow", "Weather and seasons", "Rain, snow and fog; in winter the fields turn white and the lake freezes over."),
+            ("chip", "Tuned to your phone", "The game recognises your phone and sets the graphics to match: stunning on high-end devices, smooth on entry-level ones."),
+            ("tractor", "Real physics", "Drive your tractor, car or horse across roads, fields and hillsides with a real sense of weight."),
+            ("sync", "In-game updates", "Small improvements and fixes arrive when you open the game, without a store update."),
+        ],
         "feat_k": "Features", "feat_h": "A living world",
         "feats": [
             ("A farm from scratch", "Sow wheat, barley, corn, sunflowers, sugar beet or cotton; water and harvest, and plant saplings in your own olive grove. Grow your farm step by step with barns, a coop, a greenhouse, irrigation and solar panels, and place your house, fields and barns wherever you like. Fit your tractor with a plough, seeder or harvester header, and open your own farm shop for villagers and tourists. Store your crops in the barn and sell in the right season: prices drop at harvest and rise in winter, while milk and fish spoil fast. As the farm grows, post a job ad, read the CVs, negotiate a salary and hire a steward to handle the daily chores.", ["Fields & greenhouse", "Free placement", "Solar"]),
@@ -182,14 +222,14 @@ T = {
             ("Lake and nature", "Fish Lake Hazar: big fish fight harder but sell for more, and with luck you might hook a sturgeon over 100 kg. Explore the waterfall on the northern slope, the western forests beyond Mastar Mountain and the southern plain; whistle for your horse, dive to the sunken city on the lake bed, light a campfire anywhere, play through the weather of the region you live in, forage mushrooms and be ready for hard winters (snow buries the fields, the lake freezes, village roads close), floods that spill from the lake into the village, the wolves, and the foxes and eagles after your chickens.", ["Fishing", "Waterfall", "Seasons"]),
             ("Play together", "Visit friends' villages, form a co-op, trade at the market, talk on the regional radio or by voice call, and see where you stand in the Reputation, Gold, Quest and Play time rankings.", ["Co-op", "Market", "Radio"]),
         ],
-        "gal_k": "Screenshots", "gal_h": "Scenes from the game", "gal_sub": "All captured in-game.",
+        "gal_k": "Screenshots", "gal_h": "Scenes from the game", "gal_sub": "All captured in the Unity version of the game.",
         "tr_k": "Official trailer", "tr_h": "Watch Legacy of the Land", "tr_note": "Captured in-game",
         "dev_k": "Development", "dev_h": "Unity version launches December 18",
         "dev_p": "The version of Legacy of the Land we have built with the Unity engine launches on December 18. Until then you can keep playing the game on Google Play; you can see the latest changes in Latest updates further down.",
         "dev_tags": ["Unity", "December 18", "Android · Google Play", "iOS on the way"],
         "keywords": "farming game, village building game, simulation, multiplayer, Android, Unity",
-        "t_k": "Download", "t_h": "Legacy of the Land is out now",
-        "t_sub": "The game is now available to everyone on Google Play. Install it on your Android phone or tablet and step onto your grandfather's land today.",
+        "t_k": "Download", "t_h": "The Unity version arrives December 18",
+        "t_sub": "Legacy of the Land is on Google Play. The new version, rebuilt from the ground up in Unity, launches on Friday, December 18. Install it on your Android phone or tablet and step onto your grandfather's land.",
         "t_and_h": "Google Play · Android",
         "t_and_p": "Download Legacy of the Land from the Google Play Store.", "t_get": "Get it on Google Play", "t_ios_h": "App Store · iOS", "t_ios_p": "We're working on the iPhone and iPad version.", "t_soon": "Coming soon",
         "about_k": "Studio", "about_h": "About Tasami",
@@ -215,7 +255,7 @@ def cookie(t):
             f'<button class="btn primary ck-ok" type="button">{t["ck_ok"]}</button></div>')
 
 
-NAV_IDS = ["oyun", "hikaye", "ozellikler", "goruntuler", "indir", "studyo"]
+NAV_IDS = ["oyun", "unity", "hikaye", "ozellikler", "goruntuler", "indir", "studyo"]
 
 
 def img(b, name, alt, cls="", eager=False, big=False):
@@ -273,6 +313,17 @@ def render(t):
         f'<time datetime="{c["d"]}">{day(c["d"])}</time></div><p>{html.escape(c["en"] if en else c["tr"])}</p></li>'
         for i, c in enumerate(GAME["changes"]))
     services = "".join(f"<li>{s}</li>" for s in t["services"])
+    u_feats = "".join(
+        f'<li class="u-card reveal" style="--i:{i % 4}"><svg viewBox="0 0 24 24" aria-hidden="true">{U_ICONS[ic]}</svg>'
+        f'<h3>{h}</h3><p>{d}</p></li>' for i, (ic, h, d) in enumerate(t["u_feats"]))
+    u_cdrow = "".join(f'<div class="cd-u"><b data-cd="{k}">00</b><span>{n}</span></div>'
+                   for k, n in zip(("d", "h", "m", "s"), t["u_cd_units"]))
+    u_cmp = (f'<div class="cmp reveal" style="--x:50%">'
+             f'<img class="cmp-a" src="{b}assets/img/oyun/{UNITY_AFTER}.webp" alt="{t["game"]}: {t["u_after"]}" width="1920" height="1080" loading="lazy" decoding="async">'
+             f'<div class="cmp-b"><img src="{b}assets/img/oyun/{UNITY_BEFORE}.webp" alt="{t["game"]}: {t["u_before"]}" width="1920" height="1080" loading="lazy" decoding="async"></div>'
+             f'<span class="cmp-l l">{t["u_before"]}</span><span class="cmp-l r">{t["u_after"]}</span>'
+             f'<i class="cmp-h" aria-hidden="true"><b></b></i>'
+             f'<input class="cmp-r" type="range" min="0" max="100" value="50" aria-label="{t["u_drag"]}"></div>')
     dev_tags = "".join(f"<li>{s}</li>" for s in t["dev_tags"])
     mq = "".join(f"<span>{w}</span><i>✦</i>" for w in t["marquee"])
     marquee = f'<div class="mq-row"><div class="mq-in">{mq}{mq}</div></div><div class="mq-row rev"><div class="mq-in">{mq}{mq}</div></div>'
@@ -288,19 +339,19 @@ def render(t):
          "description": t["desc"], "genre": ["Simulation", "Farming"], "gamePlatform": ["Android"], "operatingSystem": "Android", "installUrl": STORE_URL,
          "playMode": ["SinglePlayer", "MultiPlayer"], "author": org, "publisher": org,
          "inLanguage": ["tr", "en", "de", "fr", "es", "ru", "ku"], "keywords": t["keywords"],
-         "image": SITE + "assets/img/oyun/baslik-og.jpg",
+         "image": SITE + "assets/img/oyun/baslik-og.jpg", "screenshot": [SITE + f"assets/img/oyun/{n}.webp" for n, _, _ in GALLERY[:6]],
          "trailer": {"@type": "VideoObject", "name": t["game"] + " | " + t["tr_k"], "description": t["tagline"],
                      "embedUrl": "https://www.youtube.com/embed/" + YOUTUBE_ID, "url": YOUTUBE,
                      "thumbnailUrl": f"https://i.ytimg.com/vi/{YOUTUBE_ID}/hqdefault.jpg", "uploadDate": "2026-10-27T12:00:00+03:00"}},
     ], ensure_ascii=False)
     vals = dict(t, b=b, yt=YOUTUBE, stats=stats, updates=updates, story=story, chapters=chapters, jmap=jmap, feats=feats, gallery=gallery, about=about,
-                services=services, dev_tags=dev_tags, nav=nav, foot_nav=nav, marquee=marquee, ld=ld, mail_to=CONTACT,
+                services=services, dev_tags=dev_tags, u_feats=u_feats, u_cdrow=u_cdrow, u_cmp=u_cmp, u_launch=UNITY_LAUNCH, nav=nav, foot_nav=nav, marquee=marquee, ld=ld, mail_to=CONTACT,
                 privacy_url="/" + pages.PRIVACY[t["lang"]][0], terms_url="/" + pages.TERMS[t["lang"]][0],
                 store=STORE_URL, delete_url=PLAY_URL + "hesap-sil.html",
                 icons=ICONS, analytics=ANALYTICS, cookie=cookie(t),
                 canonical=SITE + t["path"],
-                hero_img=img(b, "genel", "", eager=True, big=True),
-                story_img=img(b, "kovan", scene("kovan")))
+                hero_img=img(b, "u-gunbatimi", "", eager=True, big=True),
+                story_img=img(b, "u-iskele", scene("u-iskele")))
     out = TEMPLATE
     for k, v in vals.items():
         if isinstance(v, str):

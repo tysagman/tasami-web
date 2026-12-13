@@ -1,0 +1,53 @@
+/* Unity bölümü: geri sayım, önce/sonra karşılaştırma, motor özellikleri */
+.u{position:relative;padding:130px 0 120px;background:var(--bg-2);overflow:hidden;isolation:isolate;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.u-glow{position:absolute;inset:-20% -10% auto;height:90%;z-index:-1;pointer-events:none;
+  background:radial-gradient(45% 50% at 50% 0%,rgba(201,169,122,.16),transparent 70%),radial-gradient(30% 40% at 85% 20%,rgba(140,200,255,.10),transparent 70%)}
+.u-top{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:end;margin-bottom:48px}
+.u-top .sec-head{margin:0}
+.u h2{font-size:clamp(2.2rem,5vw,4rem)}
+.u .sub{color:#b9b9b9;max-width:640px}
+.cd{border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:26px 26px 22px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.cd-t{margin:0 0 14px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.74rem;color:#9a9a9a}
+.cd-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cd-u{text-align:center;padding:14px 4px 10px;border-radius:14px;background:rgba(0,0,0,.45);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+.cd-u b{display:block;font:900 clamp(1.9rem,3.6vw,2.8rem)/1 var(--serif);color:#fff;font-variant-numeric:tabular-nums}
+.cd-u span{display:block;margin-top:6px;font-size:.78rem;color:#9a9a9a;font-weight:700}
+.cd-d{display:flex;align-items:center;gap:10px;margin:16px 0 0;font-weight:800;color:#e9e9e9;font-size:.95rem}
+.cd-d i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(95,208,138,.6);animation:ping 2s infinite}
+.cd.live .cd-row{display:none}
+.cd.live .cd-t{font:900 clamp(1.4rem,2.6vw,2rem)/1.2 var(--serif);letter-spacing:0;text-transform:none;color:#fff}
+
+.cmp{position:relative;aspect-ratio:16/9;border-radius:calc(var(--r) + 4px);overflow:hidden;background:#111;user-select:none;-webkit-user-select:none;touch-action:pan-y;
+  box-shadow:0 0 0 1px rgba(255,255,255,.1),0 50px 100px -40px rgba(0,0,0,.95),0 0 120px -40px rgba(201,169,122,.25)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp-b{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.cmp-b img{filter:grayscale(.15)}
+.cmp-l{position:absolute;top:18px;z-index:2;padding:7px 14px;border-radius:999px;font-weight:800;font-size:.8rem;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);pointer-events:none}
+.cmp-l.l{left:18px}.cmp-l.r{right:18px;background:var(--accent);color:#14110c}
+.cmp-h{position:absolute;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#fff;z-index:2;pointer-events:none;box-shadow:0 0 20px rgba(255,255,255,.6)}
+.cmp-h b{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.cmp-h b::before,.cmp-h b::after{content:"";position:absolute;top:50%;width:0;height:0;margin-top:-6px;border:6px solid transparent}
+.cmp-h b::before{left:11px;border-right-color:#000}.cmp-h b::after{right:11px;border-left-color:#000}
+.cmp-r{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:3;-webkit-appearance:none;appearance:none}
+.cmp:focus-within .cmp-h b{outline:3px solid #fff;outline-offset:4px}
+.cmp-hint{text-align:center;color:#8a8a8a;font-size:.88rem;font-weight:700;margin:14px 0 0}
+
+.u-grid{list-style:none;margin:70px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.u-card{position:relative;padding:26px 22px 24px;border-radius:var(--r);background:var(--surface);box-shadow:inset 0 0 0 1px var(--hair);overflow:hidden;
+  transition:transform .5s var(--ease-out),box-shadow .5s,background .5s;transition-delay:calc(var(--i) * 60ms)}
+.u-card::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at var(--mx,50%) var(--my,0%),rgba(255,255,255,.10),transparent 70%);opacity:0;transition:opacity .4s}
+.u-card:hover{transform:translateY(-6px);background:#121212;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),0 30px 60px -30px #000}
+.u-card:hover::before{opacity:1}
+.u-card svg{width:34px;height:34px;fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:18px}
+.u-card h3{font-size:1.2rem;margin:0 0 8px;color:#fff}
+.u-card p{margin:0;color:#a8a8a8;font-size:.95rem;line-height:1.6}
+
+@media (max-width:980px){.u-top{grid-template-columns:1fr;gap:28px}.u-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.u{padding:90px 0}.u-grid{grid-template-columns:1fr}.cd{padding:20px 16px 18px}.cd-row{gap:6px}.cmp{aspect-ratio:4/3}.cmp-l{top:12px;font-size:.72rem}.cmp-l.l{left:12px}.cmp-l.r{right:12px}}
+@media (prefers-reduced-motion:reduce){.u-card{transition:none}.cd-d i{animation:none}}
+.u .kicker{color:var(--accent)}
+/* Unity görselleri: kapak yavaş yakınlaşır, indirme arka planı Unity çayırı */
+.hero-media img{animation:kb 26s ease-in-out infinite alternate;transform-origin:60% 55%}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+@media (prefers-reduced-motion:reduce){.hero-media img{animation:none}}
+.test-bg{background-image:linear-gradient(180deg,rgba(10,10,10,.88),rgba(10,10,10,.97)),url("img/oyun/u-cayir-k.webp")}
