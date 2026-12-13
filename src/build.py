@@ -44,6 +44,10 @@ GALLERY = [
     ("u-tarla", "Köy ve meyve bahçeleri", "The village and its orchards"),
     ("u-kartal", "Kartal tepesi", "Eagle hill"),
     ("u-konak", "Dedenin taş konağı", "Grandpa's stone mansion"),
+    ("u-ciftlik", "Yolcu Çiftliği ve tarhlar", "Yolcu Farm and its garden beds"),
+    ("u-fabrikalar", "Sanayi bölgesi", "The industrial zone"),
+    ("u-fabrika", "Un fabrikası", "The flour mill"),
+    ("u-karakter", "Köy meydanında köylülerle", "With villagers in the square"),
 ]
 
 # görsellerin alt metinleri (galeri başlıkları + galeride olmayanlar)
@@ -51,11 +55,11 @@ SCENE = {n: (tr, en) for n, tr, en in GALLERY}
 SCENE["fabrikalar"] = ("Fabrikalar", "Factories")
 SCENE["genel"] = ("Hazar Gölü kıyısında köy ve çiftlik", "Village and farm on the shores of Lake Hazar")
 
-CHAPTER_IMG = ["u-ahir", "u-tarla", "u-camlibel", "fabrikalar", "u-sehir", "u-konak"]
+CHAPTER_IMG = ["u-ciftlik", "u-tarla", "u-camlibel", "u-fabrikalar", "u-sehir", "u-konak"]
 # journey map over genel.webp (viewBox 1600x900): pin of each chapter and where its photo card floats (% of the map)
 JMAP_PINS = [(416, 477), (704, 572), (624, 342), (1290, 640), (1408, 351), (1158, 414)]
 JMAP_CARDS = [(11, 30), (40, 87), (29, 11), (84, 88), (89, 12), (61, 12)]
-JMAP_THUMB = ["u-ahir", "u-tarla", "u-camlibel", "fabrikalar", "u-iskele", "u-konak"]
+JMAP_THUMB = ["u-ciftlik", "u-tarla", "u-camlibel", "u-fabrikalar", "u-iskele", "u-konak"]
 # Unity bölümü: önce/sonra karşılaştırması (eski web görüntüsü, Unity görüntüsü) ve yayın anı (TR saati)
 UNITY_BEFORE = "koy-meydani"
 UNITY_AFTER = "u-meydan"
@@ -70,7 +74,7 @@ U_ICONS = {
     "tractor": '<circle cx="7" cy="16.5" r="4"/><circle cx="18.5" cy="18" r="2.5"/><path d="M4 12.5V6h7l2 6h6.5v4M11 6v6.5M16 18h-5"/>',
     "sync": '<path d="M20 11a8 8 0 0 0-14.3-4.9L3.5 8.5M4 13a8 8 0 0 0 14.3 4.9l2.2-2.4M3.5 3.5v5h5M20.5 20.5v-5h-5"/>',
 }
-FEATURE_IMG = ["u-ahir", "u-cayir", "u-meydan", "u-sehir", "u-gol", "u-gece"]
+FEATURE_IMG = ["u-ciftlik", "u-ahir", "u-meydan", "u-fabrikalar", "u-gol", "u-karakter"]
 
 T = {
     "tr": {
@@ -351,7 +355,7 @@ def render(t):
                 icons=ICONS, analytics=ANALYTICS, cookie=cookie(t),
                 canonical=SITE + t["path"],
                 hero_img=img(b, "u-gunbatimi", "", eager=True, big=True),
-                story_img=img(b, "u-iskele", scene("u-iskele")))
+                story_img=img(b, "u-karakter", scene("u-karakter")))
     out = TEMPLATE
     for k, v in vals.items():
         if isinstance(v, str):
