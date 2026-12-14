@@ -153,7 +153,7 @@ T = {
         "about_org": "İki kimya mühendisinin kurduğu, oyun tasarımı, oyun geliştirme ve mobil uygulama stüdyosu.",
         "about": [
             "Tasami, oyun tasarlayan ve geliştiren, mobil ve web uygulamaları üreten bağımsız bir stüdyo. İki kimya mühendisi tarafından kuruldu.",
-            "Mühendislikten gelen alışkanlıkla çalışıyoruz: önce ölçüyor, deniyor ve iyileştiriyor, sonra sistemi kuruyoruz. Oyunlarımızda ekonomi, üretim zinciri ve dünya bu yüzden birbirine bağlı ve tutarlı. Oyunlarımızı Unity ile geliştiriyoruz.",
+            "Önce ölçüyoruz, deniyoruz, iyileştiriyoruz, sonra sistemi kuruyoruz. Oyunlarımızda ekonomi, üretim zinciri ve dünya bu yüzden birbirine bağlı ve tutarlı. Oyunlarımızı Unity ile geliştiriyoruz.",
             "Adımız kurucularımızın adlarından geliyor: Taha ve Sami.",
         ],
         "services": ["Oyun tasarımı ve geliştirme", "Unity", "Mobil uygulamalar", "Web uygulamaları"],
@@ -240,7 +240,7 @@ T = {
         "about_org": "A game design, game development and mobile app studio founded by two chemical engineers.",
         "about": [
             "Tasami is an independent studio that designs and develops games and builds mobile and web apps. It was founded by two chemical engineers.",
-            "We work the way engineers do: first we measure, test and improve, then we build the system. That is why the economy, production chains and world in our games fit together. We develop our games with Unity.",
+            "First we measure, test and improve, then we build the system. That is why the economy, production chains and world in our games fit together. We develop our games with Unity.",
             "Our name comes from our founders' names: Taha and Sami.",
         ],
         "services": ["Game design & development", "Unity", "Mobile apps", "Web apps"],
