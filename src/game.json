@@ -1,10 +1,16 @@
 {
- "v": 871,
+ "v": 872,
  "version": "1.00",
  "quests": 220,
  "chapters": 6,
  "languages": 7,
  "changes": [
+  {
+   "v": 872,
+   "d": "2026-12-19",
+   "tr": "Reklam ödülleri kısa bir süre için kapalı; 17 Ocak'ta yeniden açılacak.",
+   "en": "Ad rewards are paused for a short while; they return on 17 January."
+  },
   {
    "v": 871,
    "d": "2026-12-11",
@@ -16,12 +22,6 @@
    "d": "2026-11-28",
    "tr": "Dağ evinin üst katından artık rahatça inilir. Havuzda kenarın dışına yüzülmez. Hasan Dede'nin tarlasında römork dolunca traktör durmaz, ürün ambara ve çantaya gider; römorktaki tohumla da ekilir.",
    "en": "You can now easily go down from the mountain house's upper floor. You can no longer swim outside the pool edge. On Grandpa Hasan's field the tractor keeps going when the trailer is full; produce goes to the barn and bag, and seeds in the trailer are used for planting."
-  },
-  {
-   "v": 869,
-   "d": "2026-11-27",
-   "tr": "Hesabını silince mesajların, şikâyet ve geri bildirimlerin, klan üyeliğin de otomatik silinir; şikâyetlerde e-posta tutulmaz.",
-   "en": "Deleting your account now also removes your messages, reports, feedback and clan membership automatically; reports no longer store your email."
   }
  ]
 }
