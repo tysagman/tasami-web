@@ -36,7 +36,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/unity.css">
+<link rel="stylesheet" href="assets/unity.css?v=1222">
 <script>(function(c){c.add('js');try{if(!sessionStorage.getItem('tsm-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('intro-on')}catch(e){}})(document.documentElement.classList)</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "Tasami", "url": "https://tasami.com.tr/", "inLanguage": "tr", "publisher": {"@type": "Organization", "@id": "https://tasami.com.tr/#tasami", "name": "Tasami"}}, {"@context": "https://schema.org", "@type": "Organization", "@id": "https://tasami.com.tr/#tasami", "name": "Tasami", "url": "https://tasami.com.tr/", "logo": "https://tasami.com.tr/assets/img/tasami-logo.png", "email": "info@tasami.com.tr", "description": "İki kimya mühendisinin kurduğu, oyun tasarımı, oyun geliştirme ve mobil uygulama stüdyosu.", "knowsAbout": ["Game design", "Game development", "Unity", "Mobile apps", "Web apps"]}, {"@context": "https://schema.org", "@type": "VideoGame", "name": "Toprağın Mirası", "alternateName": "Legacy of the Land", "url": "https://tasami.com.tr/", "description": "Toprağın Mirası: Hazar Gölü kıyısında dedenden kalan toprakta çiftlik, köy ve fabrika kurduğun 3D çok oyunculu yaşam oyunu. Şimdi Google Play'de.", "genre": ["Simulation", "Farming"], "gamePlatform": ["Android"], "operatingSystem": "Android", "installUrl": "https://play.google.com/store/apps/details?id=com.tasami.topraginmirasi", "playMode": ["SinglePlayer", "MultiPlayer"], "author": {"@type": "Organization", "@id": "https://tasami.com.tr/#tasami", "name": "Tasami"}, "publisher": {"@type": "Organization", "@id": "https://tasami.com.tr/#tasami", "name": "Tasami"}, "inLanguage": ["tr", "en", "de", "fr", "es", "ru", "ku"], "keywords": "çiftlik oyunu, köy kurma oyunu, simülasyon, çok oyunculu, Android, Unity", "image": "https://tasami.com.tr/assets/img/oyun/baslik-og.jpg", "screenshot": ["https://tasami.com.tr/assets/img/oyun/u-gunbatimi.webp", "https://tasami.com.tr/assets/img/oyun/u-meydan.webp", "https://tasami.com.tr/assets/img/oyun/u-gol.webp", "https://tasami.com.tr/assets/img/oyun/u-akpinar.webp", "https://tasami.com.tr/assets/img/oyun/u-ahir.webp", "https://tasami.com.tr/assets/img/oyun/u-gece.webp"], "trailer": {"@type": "VideoObject", "name": "Toprağın Mirası | Resmî fragman", "description": "Dedenden kalan toprağa boş elle gel. Çiftliğini kur, köyünü büyüt, fabrikalarını işlet ve Hazar Gölü kıyısında kendi mirasını bırak.", "embedUrl": "https://www.youtube.com/embed/VAp9sWofOYo", "url": "https://www.youtube.com/watch?v=VAp9sWofOYo", "thumbnailUrl": "https://i.ytimg.com/vi/VAp9sWofOYo/hqdefault.jpg", "uploadDate": "2026-10-27T12:00:00+03:00"}}]</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "fb4c1c174d214c309af63e72ce75216d"}'></script>
@@ -65,14 +65,14 @@
     <div class="hero-shade" aria-hidden="true"></div>
     <canvas class="hero-fx" aria-hidden="true"></canvas>
     <div class="wrap hero-in">
-      <p class="kicker">Unity ile yeniden doğdu</p>
+      <p class="kicker"><span><span lang="en">Unity</span> ile yeniden doğdu</span></p>
       <h1 class="hero-title">Toprağın Mirası</h1>
       <p class="lead">Dedenden kalan toprağa boş elle gel. Çiftliğini kur, köyünü büyüt, fabrikalarını işlet ve Hazar Gölü kıyısında kendi mirasını bırak.</p>
       <div class="cta">
         <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.tasami.topraginmirasi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17l15-8.5z"/></svg>Google Play'den indir</a>
         <button class="btn glass" type="button" data-trailer><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z"/></svg>Fragmanı izle</button>
       </div>
-      <p class="badge"><i></i>Unity sürümü 18 Aralık Cuma Google Play'de</p>
+      <p class="badge"><i></i>Unity sürümü çok yakında Google Play'de</p>
     </div>
     <a class="scroll-cue" href="#hikaye"><span>Keşfet</span><i></i></a>
   </section>
@@ -85,11 +85,10 @@
     <div class="u-glow" aria-hidden="true"></div>
     <div class="wrap">
       <div class="u-top">
-        <div class="sec-head reveal"><p class="kicker">Yeni motor · Unity</p><h2 id="u-h">Toprağın Mirası, Unity ile yeniden doğdu</h2><p class="sub">Aynı hikâye, aynı köy, bambaşka bir dünya. Oyunu Unity oyun motorunda baştan kurduk: gerçek ışık ve gölge, canlı karakterler, içine girebildiğin binalar ve telefonuna göre ayarlanan grafikler.</p></div>
-        <div class="cd reveal" data-launch="2026-12-18T00:00:00+03:00" data-live="Unity sürümü yayında!">
-          <p class="cd-t">Unity sürümünün yayınına</p>
-          <div class="cd-row"><div class="cd-u"><b data-cd="d">00</b><span>gün</span></div><div class="cd-u"><b data-cd="h">00</b><span>saat</span></div><div class="cd-u"><b data-cd="m">00</b><span>dakika</span></div><div class="cd-u"><b data-cd="s">00</b><span>saniye</span></div></div>
-          <p class="cd-d"><i></i>18 Aralık Cuma · Google Play</p>
+        <div class="sec-head reveal"><p class="kicker"><span>Yeni motor · <span lang="en">Unity</span></span></p><h2 id="u-h">Toprağın Mirası, Unity ile yeniden doğdu</h2><p class="sub">Aynı hikâye, aynı köy, bambaşka bir dünya. Oyunu Unity oyun motorunda baştan kurduk: gerçek ışık ve gölge, canlı karakterler, içine girebildiğin binalar ve telefonuna göre ayarlanan grafikler.</p></div>
+        <div class="cd reveal">
+          <p class="cd-t">Unity sürümü çok yakında</p>
+          <p class="cd-d"><i></i>Son hazırlıklar · Google Play</p>
         </div>
       </div>
       <div class="cmp reveal" style="--x:50%"><img class="cmp-a" src="assets/img/oyun/u-meydan.webp" alt="Toprağın Mirası: Unity sürümü" width="1920" height="1080" loading="lazy" decoding="async"><div class="cmp-b"><img src="assets/img/oyun/koy-meydani.webp" alt="Toprağın Mirası: Eski sürüm" width="1920" height="1080" loading="lazy" decoding="async"></div><span class="cmp-l l">Eski sürüm</span><span class="cmp-l r">Unity sürümü</span><i class="cmp-h" aria-hidden="true"><b></b></i><input class="cmp-r" type="range" min="0" max="100" value="50" aria-label="Kaydır ve farkı gör"></div>
@@ -163,7 +162,7 @@
   <section class="test" id="indir">
     <div class="test-bg" aria-hidden="true"></div>
     <div class="wrap test-grid">
-      <div class="sec-head test-head reveal"><p class="kicker">İndir</p><h2>Unity sürümü 18 Aralık'ta</h2><p class="sub">Toprağın Mirası Google Play'de. Unity ile baştan kurduğumuz yeni sürüm 18 Aralık Cuma günü yayında. Android telefonuna ya da tabletine indir, dedenden kalan toprağa adım at.</p></div>
+      <div class="sec-head test-head reveal"><p class="kicker">İndir</p><h2>Unity sürümü çok yakında</h2><p class="sub">Toprağın Mirası Google Play'de. Unity ile baştan kurduğumuz yeni sürüm çok yakında aynı sayfadan gelecek. Oyunu şimdiden Android telefonuna ya da tabletine indir, dedenden kalan toprağa adım at.</p></div>
       <div class="card play reveal">
         <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17l15-8.5z"/></svg>Google Play · Android</h3>
         <p>Toprağın Mirası'nı Google Play mağazasından indir.</p>
@@ -233,6 +232,6 @@
 <script src="assets/rise.js" defer></script>
 <script src="assets/site.js" defer></script>
 <script src="assets/extra.js" defer></script>
-<script src="assets/unity.js" defer></script>
+<script src="assets/unity.js?v=1222" defer></script>
 </body>
 </html>

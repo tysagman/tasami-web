@@ -7,15 +7,9 @@
 .u h2{font-size:clamp(2.2rem,5vw,4rem)}
 .u .sub{color:#b9b9b9;max-width:640px}
 .cd{border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:26px 26px 22px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.cd-t{margin:0 0 14px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.74rem;color:#9a9a9a}
-.cd-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.cd-u{text-align:center;padding:14px 4px 10px;border-radius:14px;background:rgba(0,0,0,.45);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
-.cd-u b{display:block;font:900 clamp(1.9rem,3.6vw,2.8rem)/1 var(--serif);color:#fff;font-variant-numeric:tabular-nums}
-.cd-u span{display:block;margin-top:6px;font-size:.78rem;color:#9a9a9a;font-weight:700}
 .cd-d{display:flex;align-items:center;gap:10px;margin:16px 0 0;font-weight:800;color:#e9e9e9;font-size:.95rem}
 .cd-d i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(95,208,138,.6);animation:ping 2s infinite}
-.cd.live .cd-row{display:none}
-.cd.live .cd-t{font:900 clamp(1.4rem,2.6vw,2rem)/1.2 var(--serif);letter-spacing:0;text-transform:none;color:#fff}
+.cd-t{margin:0 0 14px;font:900 clamp(1.4rem,2.6vw,2rem)/1.2 var(--serif);letter-spacing:0;text-transform:none;color:#fff}
 
 .cmp{position:relative;aspect-ratio:16/9;border-radius:calc(var(--r) + 4px);overflow:hidden;background:#111;user-select:none;-webkit-user-select:none;touch-action:pan-y;
   box-shadow:0 0 0 1px rgba(255,255,255,.1),0 50px 100px -40px rgba(0,0,0,.95),0 0 120px -40px rgba(201,169,122,.25)}
@@ -43,11 +37,11 @@
 .u-card p{margin:0;color:#a8a8a8;font-size:.95rem;line-height:1.6}
 
 @media (max-width:980px){.u-top{grid-template-columns:1fr;gap:28px}.u-grid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){.u{padding:90px 0}.u-grid{grid-template-columns:1fr}.cd{padding:20px 16px 18px}.cd-row{gap:6px}.cmp{aspect-ratio:4/3}.cmp-l{top:12px;font-size:.72rem}.cmp-l.l{left:12px}.cmp-l.r{right:12px}}
+@media (max-width:560px){.u{padding:90px 0}.u-grid{grid-template-columns:1fr}.cd{padding:20px 16px 18px}.cmp{aspect-ratio:4/3}.cmp-l{top:12px;font-size:.72rem}.cmp-l.l{left:12px}.cmp-l.r{right:12px}}
 @media (prefers-reduced-motion:reduce){.u-card{transition:none}.cd-d i{animation:none}}
 .u .kicker{color:var(--accent)}
 /* Unity görselleri: kapak yavaş yakınlaşır, indirme arka planı Unity çayırı */
 .hero-media img{animation:kb 26s ease-in-out infinite alternate;transform-origin:60% 55%}
 @keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12)}}
 @media (prefers-reduced-motion:reduce){.hero-media img{animation:none}}
-.test-bg{background-image:linear-gradient(180deg,rgba(10,10,10,.88),rgba(10,10,10,.97)),url("img/oyun/u-cayir-k.webp")}
+.test-bg{background-image:linear-gradient(180deg,rgba(10,10,10,.88),rgba(10,10,10,.97)),url("img/oyun/u-cayir-k.webp");background-size:cover;background-position:center}

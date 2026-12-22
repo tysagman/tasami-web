@@ -1,27 +1,5 @@
-// Unity bölümü: yayın geri sayımı ve önce/sonra karşılaştırma kaydırıcısı.
+// Unity bölümü: önce/sonra karşılaştırma kaydırıcısı.
 (() => {
-  const cd = document.querySelector('.cd[data-launch]');
-  if (cd) {
-    const end = Date.parse(cd.dataset.launch);
-    const el = k => cd.querySelector(`[data-cd="${k}"]`);
-    const pad = n => String(n).padStart(2, '0');
-    const tick = () => {
-      const ms = end - Date.now();
-      if (!(ms > 0)) {
-        cd.classList.add('live');
-        cd.querySelector('.cd-t').textContent = cd.dataset.live;
-        return;
-      }
-      const s = Math.floor(ms / 1000);
-      el('d').textContent = pad(Math.floor(s / 86400));
-      el('h').textContent = pad(Math.floor(s / 3600) % 24);
-      el('m').textContent = pad(Math.floor(s / 60) % 60);
-      el('s').textContent = pad(s % 60);
-      setTimeout(tick, 1000 - (Date.now() % 1000));
-    };
-    tick();
-  }
-
   document.querySelectorAll('.cmp').forEach(c => {
     const r = c.querySelector('.cmp-r');
     const set = v => { c.style.setProperty('--x', v + '%'); };

@@ -60,10 +60,34 @@ CHAPTER_IMG = ["u-ciftlik", "u-tarla", "u-camlibel", "u-fabrikalar", "u-sehir", 
 JMAP_PINS = [(416, 477), (704, 572), (624, 342), (1290, 640), (1408, 351), (1158, 414)]
 JMAP_CARDS = [(11, 30), (40, 87), (29, 11), (84, 88), (89, 12), (61, 12)]
 JMAP_THUMB = ["u-ciftlik", "u-tarla", "u-camlibel", "u-fabrikalar", "u-iskele", "u-konak"]
-# Unity bölümü: önce/sonra karşılaştırması (eski web görüntüsü, Unity görüntüsü) ve yayın anı (TR saati)
+# Unity bölümü: önce/sonra karşılaştırması (eski web görüntüsü, Unity görüntüsü)
 UNITY_BEFORE = "koy-meydani"
 UNITY_AFTER = "u-meydan"
-UNITY_LAUNCH = "2026-12-18T00:00:00+03:00"
+# Unity sürümü Google Play'e çıkınca bunu True yapıp  python3 src/build.py  çalıştırın:
+# aşağıdaki STATUS metinleri "çok yakında"dan "yayında"ya döner.
+UNITY_LIVE = False
+STATUS = {
+    "tr": {
+        False: {"badge": "Unity sürümü çok yakında Google Play'de",
+                "u_cd": "Unity sürümü çok yakında", "u_date": "Son hazırlıklar · Google Play",
+                "t_h": "Unity sürümü çok yakında",
+                "t_sub": "Toprağın Mirası Google Play'de. Unity ile baştan kurduğumuz yeni sürüm çok yakında aynı sayfadan gelecek. Oyunu şimdiden Android telefonuna ya da tabletine indir, dedenden kalan toprağa adım at."},
+        True: {"badge": "Unity sürümü Google Play'de",
+               "u_cd": "Unity sürümü yayında!", "u_date": "Şimdi Google Play'de",
+               "t_h": "Unity sürümü yayında",
+               "t_sub": "Toprağın Mirası'nın Unity ile baştan kurduğumuz yeni sürümü Google Play'de. Android telefonuna ya da tabletine indir, dedenden kalan toprağa adım at."},
+    },
+    "en": {
+        False: {"badge": "Unity version coming soon to Google Play",
+                "u_cd": "Unity version coming soon", "u_date": "Final preparations · Google Play",
+                "t_h": "The Unity version is coming soon",
+                "t_sub": "Legacy of the Land is on Google Play. The new version, rebuilt from the ground up in Unity, is coming soon to the same page. Install the game on your Android phone or tablet now and step onto your grandfather's land."},
+        True: {"badge": "Unity version out now on Google Play",
+               "u_cd": "The Unity version is out now!", "u_date": "Now on Google Play",
+               "t_h": "The Unity version is out now",
+               "t_sub": "The new version of Legacy of the Land, rebuilt from the ground up in Unity, is on Google Play. Install it on your Android phone or tablet and step onto your grandfather's land."},
+    },
+}
 U_ICONS = {
     "sun": '<circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/>',
     "run": '<circle cx="14.5" cy="4" r="2"/><path d="M7 21l3.5-6 3 2.5V22M5 11.5l3.5-3.5 4.5 1 2.5 3.5 3 .5M10.5 15l2-6"/>',
@@ -86,12 +110,11 @@ T = {
         "og_alt": "Toprağın Mirası oyun logosu",
         "nav": ["Oyun", "Unity", "Hikâye", "Özellikler", "Görüntüler", "İndir", "Stüdyo"],
         "menu": "Menü", "foot_site": "Site", "foot_legal": "Yasal", "foot_contact": "İletişim", "other_lang_code": "en",
-        "kicker": "Unity ile yeniden doğdu",
+        "kicker": '<span><span lang="en">Unity</span> ile yeniden doğdu</span>',
         "game": "Toprağın Mirası",
         "tagline": "Dedenden kalan toprağa boş elle gel. Çiftliğini kur, köyünü büyüt, fabrikalarını işlet ve Hazar Gölü kıyısında kendi mirasını bırak.",
         "cta_test": "Google Play'den indir",
         "cta_watch": "Fragmanı izle",
-        "badge": "Unity sürümü 18 Aralık Cuma Google Play'de",
         "scroll": "Keşfet",
         "presents": "sunar", "skip": "Geç", "yt_btn": "YouTube'da izle", "upd_k": "Oyunla eş zamanlı", "upd_h": "Son güncellemeler", "upd_v": "Sürüm", "slogan": "Topraktan Sanayiye",
         "trailer": "toprak-mirasi-fragman.mp4?v=1214",
@@ -115,10 +138,8 @@ T = {
             ("Yollar ve Limanlar", "Kamyon filosu ve ihracat gemileriyle Demirkol AŞ'ye karşı Pazar Savaşı: Elazığ, Malatya, Diyarbakır, İstanbul Gıda Fuarı ve kendi markan."),
             ("Miras", "Demirkol AŞ'yi devral: köylülerden pay topla, ihaleye gir, yönetim kurulunu yönet; sonunda Hasan Dede'nin son mektubu."),
         ],
-        "u_k": "Yeni motor · Unity", "u_h": "Toprağın Mirası, Unity ile yeniden doğdu",
+        "u_k": '<span>Yeni motor · <span lang="en">Unity</span></span>', "u_h": "Toprağın Mirası, Unity ile yeniden doğdu",
         "u_sub": "Aynı hikâye, aynı köy, bambaşka bir dünya. Oyunu Unity oyun motorunda baştan kurduk: gerçek ışık ve gölge, canlı karakterler, içine girebildiğin binalar ve telefonuna göre ayarlanan grafikler.",
-        "u_cd": "Unity sürümünün yayınına", "u_cd_units": ["gün", "saat", "dakika", "saniye"], "u_live": "Unity sürümü yayında!",
-        "u_date": "18 Aralık Cuma · Google Play",
         "u_before": "Eski sürüm", "u_after": "Unity sürümü", "u_drag": "Kaydır ve farkı gör",
         "u_feats": [
             ("sun", "Gerçek ışık ve gölge", "Güneş gün boyunca yol alır, gölgeler uzayıp kısalır; akşam olunca köyün lambaları yanar."),
@@ -141,12 +162,8 @@ T = {
         ],
         "gal_k": "Görüntüler", "gal_h": "Oyundan kareler", "gal_sub": "Tümü Unity sürümünün içinden, gerçek görüntülerdir.",
         "tr_k": "Resmî fragman", "tr_h": "Toprağın Mirası'nı izle", "tr_note": "Oyun içinden çekilmiştir",
-        "dev_k": "Geliştirme", "dev_h": "Unity sürümü 18 Aralık'ta yayında",
-        "dev_p": "Toprağın Mirası'nın Unity oyun motoruyla geliştirdiğimiz sürümü 18 Aralık'ta yayında. O güne kadar oyunu Google Play'de oynamaya devam edebilirsin; en son yenilikleri aşağıdaki Son güncellemeler bölümünde görebilirsin.",
-        "dev_tags": ["Unity", "18 Aralık", "Android · Google Play", "iOS yolda"],
         "keywords": "çiftlik oyunu, köy kurma oyunu, simülasyon, çok oyunculu, Android, Unity",
-        "t_k": "İndir", "t_h": "Unity sürümü 18 Aralık'ta",
-        "t_sub": "Toprağın Mirası Google Play'de. Unity ile baştan kurduğumuz yeni sürüm 18 Aralık Cuma günü yayında. Android telefonuna ya da tabletine indir, dedenden kalan toprağa adım at.",
+        "t_k": "İndir",
         "t_and_h": "Google Play · Android",
         "t_and_p": "Toprağın Mirası'nı Google Play mağazasından indir.", "t_get": "Google Play'den indir", "t_ios_h": "App Store · iOS", "t_ios_p": "iPhone ve iPad sürümü üzerinde çalışıyoruz.", "t_soon": "Yakında",
         "about_k": "Stüdyo", "about_h": "Tasami hakkında",
@@ -178,7 +195,6 @@ T = {
         "tagline": "Arrive empty-handed on the land your grandfather left you. Build your farm, grow your village, run your factories and leave your own legacy on the shores of Lake Hazar.",
         "cta_test": "Get it on Google Play",
         "cta_watch": "Watch the trailer",
-        "badge": "Unity version on Google Play Friday, December 18",
         "scroll": "Explore",
         "presents": "presents", "skip": "Skip", "yt_btn": "Watch on YouTube", "upd_k": "Live from the game", "upd_h": "Latest updates", "upd_v": "Version", "slogan": "From Soil to Industry",
         "trailer": "legacy-of-the-land-trailer.mp4?v=1214",
@@ -204,8 +220,6 @@ T = {
         ],
         "u_k": "New engine · Unity", "u_h": "Legacy of the Land, reborn in Unity",
         "u_sub": "The same story, the same village, a whole new world. We rebuilt the game from the ground up in the Unity engine: real light and shadow, lifelike characters, buildings you can walk into and graphics that adapt to your phone.",
-        "u_cd": "Unity version launches in", "u_cd_units": ["days", "hours", "minutes", "seconds"], "u_live": "The Unity version is out now!",
-        "u_date": "Friday, December 18 · Google Play",
         "u_before": "Old version", "u_after": "Unity version", "u_drag": "Drag to see the difference",
         "u_feats": [
             ("sun", "Real light and shadow", "The sun crosses the sky, shadows stretch and shrink, and the village lamps light up at dusk."),
@@ -228,12 +242,8 @@ T = {
         ],
         "gal_k": "Screenshots", "gal_h": "Scenes from the game", "gal_sub": "All captured in the Unity version of the game.",
         "tr_k": "Official trailer", "tr_h": "Watch Legacy of the Land", "tr_note": "Captured in-game",
-        "dev_k": "Development", "dev_h": "Unity version launches December 18",
-        "dev_p": "The version of Legacy of the Land we have built with the Unity engine launches on December 18. Until then you can keep playing the game on Google Play; you can see the latest changes in Latest updates further down.",
-        "dev_tags": ["Unity", "December 18", "Android · Google Play", "iOS on the way"],
         "keywords": "farming game, village building game, simulation, multiplayer, Android, Unity",
-        "t_k": "Download", "t_h": "The Unity version arrives December 18",
-        "t_sub": "Legacy of the Land is on Google Play. The new version, rebuilt from the ground up in Unity, launches on Friday, December 18. Install it on your Android phone or tablet and step onto your grandfather's land.",
+        "t_k": "Download",
         "t_and_h": "Google Play · Android",
         "t_and_p": "Download Legacy of the Land from the Google Play Store.", "t_get": "Get it on Google Play", "t_ios_h": "App Store · iOS", "t_ios_p": "We're working on the iPhone and iPad version.", "t_soon": "Coming soon",
         "about_k": "Studio", "about_h": "About Tasami",
@@ -320,15 +330,12 @@ def render(t):
     u_feats = "".join(
         f'<li class="u-card reveal" style="--i:{i % 4}"><svg viewBox="0 0 24 24" aria-hidden="true">{U_ICONS[ic]}</svg>'
         f'<h3>{h}</h3><p>{d}</p></li>' for i, (ic, h, d) in enumerate(t["u_feats"]))
-    u_cdrow = "".join(f'<div class="cd-u"><b data-cd="{k}">00</b><span>{n}</span></div>'
-                   for k, n in zip(("d", "h", "m", "s"), t["u_cd_units"]))
     u_cmp = (f'<div class="cmp reveal" style="--x:50%">'
              f'<img class="cmp-a" src="{b}assets/img/oyun/{UNITY_AFTER}.webp" alt="{t["game"]}: {t["u_after"]}" width="1920" height="1080" loading="lazy" decoding="async">'
              f'<div class="cmp-b"><img src="{b}assets/img/oyun/{UNITY_BEFORE}.webp" alt="{t["game"]}: {t["u_before"]}" width="1920" height="1080" loading="lazy" decoding="async"></div>'
              f'<span class="cmp-l l">{t["u_before"]}</span><span class="cmp-l r">{t["u_after"]}</span>'
              f'<i class="cmp-h" aria-hidden="true"><b></b></i>'
              f'<input class="cmp-r" type="range" min="0" max="100" value="50" aria-label="{t["u_drag"]}"></div>')
-    dev_tags = "".join(f"<li>{s}</li>" for s in t["dev_tags"])
     mq = "".join(f"<span>{w}</span><i>✦</i>" for w in t["marquee"])
     marquee = f'<div class="mq-row"><div class="mq-in">{mq}{mq}</div></div><div class="mq-row rev"><div class="mq-in">{mq}{mq}</div></div>'
     nav = "".join(f'<a href="#{i}">{n}</a>' for i, n in zip(NAV_IDS, t["nav"]))
@@ -348,8 +355,8 @@ def render(t):
                      "embedUrl": "https://www.youtube.com/embed/" + YOUTUBE_ID, "url": YOUTUBE,
                      "thumbnailUrl": f"https://i.ytimg.com/vi/{YOUTUBE_ID}/hqdefault.jpg", "uploadDate": "2026-10-27T12:00:00+03:00"}},
     ], ensure_ascii=False)
-    vals = dict(t, b=b, yt=YOUTUBE, stats=stats, updates=updates, story=story, chapters=chapters, jmap=jmap, feats=feats, gallery=gallery, about=about,
-                services=services, dev_tags=dev_tags, u_feats=u_feats, u_cdrow=u_cdrow, u_cmp=u_cmp, u_launch=UNITY_LAUNCH, nav=nav, foot_nav=nav, marquee=marquee, ld=ld, mail_to=CONTACT,
+    vals = dict(t, **STATUS[t["lang"]][UNITY_LIVE], b=b, yt=YOUTUBE, stats=stats, updates=updates, story=story, chapters=chapters, jmap=jmap, feats=feats, gallery=gallery, about=about,
+                services=services, u_feats=u_feats, u_cmp=u_cmp, nav=nav, foot_nav=nav, marquee=marquee, ld=ld, mail_to=CONTACT,
                 privacy_url="/" + pages.PRIVACY[t["lang"]][0], terms_url="/" + pages.TERMS[t["lang"]][0],
                 store=STORE_URL, delete_url=PLAY_URL + "hesap-sil.html",
                 icons=ICONS, analytics=ANALYTICS, cookie=cookie(t),
