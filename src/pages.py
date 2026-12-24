@@ -13,7 +13,7 @@ PRIVACY = {
 <p class="doc-lead">Bu metin tasami.com.tr web sitesi içindir ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında aydınlatma metni yerine geçer. Toprağın Mirası oyununun kendi gizlilik politikası için <a href="{game_privacy}">buraya</a> bakabilirsin.</p>
 
 <h2>Veri sorumlusu</h2>
-<p>Tasami (kurucular Taha ve Sami). İletişim: <a href="mailto:{mail}">{mail}</a></p>
+<p>Taha Yusuf Sağman ve Sami Ülük (Tasami). İletişim: <a href="mailto:{mail}">{mail}</a></p>
 
 <h2>Hangi verileri topluyoruz?</h2>
 <p>Sitede form, üyelik ya da hesap yoktur; senden ad, e-posta gibi bir bilgi istemeyiz. Aşağıdaki teknik bilgiler sen sayfayı açınca tarayıcın üzerinden, otomatik yolla oluşur.</p>
@@ -47,7 +47,7 @@ PRIVACY = {
 <p class="doc-lead">This policy covers the tasami.com.tr website. It also serves as our notice under Turkey's Personal Data Protection Law No. 6698 (KVKK). For the privacy policy of the game Legacy of the Land, see <a href="{game_privacy}">this page</a>.</p>
 
 <h2>Data controller</h2>
-<p>Tasami (founders Taha and Sami). Contact: <a href="mailto:{mail}">{mail}</a></p>
+<p>Taha Yusuf Sağman and Sami Ülük (Tasami). Contact: <a href="mailto:{mail}">{mail}</a></p>
 
 <h2>What we collect</h2>
 <p>The site has no forms, sign-ups or accounts; we never ask for your name, email or similar details. The technical information below is created automatically through your browser when you open a page.</p>
