@@ -45,3 +45,11 @@
 @keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12)}}
 @media (prefers-reduced-motion:reduce){.hero-media img{animation:none}}
 .test-bg{background-image:linear-gradient(180deg,rgba(10,10,10,.88),rgba(10,10,10,.97)),url("img/oyun/u-cayir-k.webp");background-size:cover;background-position:center}
+
+/* 25 Aralık: eski sürümde oynayanlar için geçiş kartı */
+.test-grid{grid-template-areas:"head form" "ios form" "old old"}
+.card.old{grid-area:old}
+.card.old ol{margin:0 0 1em;padding-left:1.3em;display:grid;gap:.6em;line-height:1.55}
+.card.old b{color:#fff}
+.card.old p{margin:0}
+@media (max-width:980px){.test-grid{grid-template-areas:"head" "form" "ios" "old"}}
