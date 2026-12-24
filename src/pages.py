@@ -29,7 +29,7 @@ PRIVACY = {
 <p>Bilgiler yalnızca siteyi çalıştıran hizmetlere gider: GitHub (sitenin yayınlanması), Cloudflare (ziyaret sayımı) ve Google (yazı tipleri). Bu şirketlerin sunucuları Türkiye dışında olabilir; bu, KVKK madde 9 kapsamında yurt dışına aktarım sayılır. Yasal zorunluluk olursa yetkili makamlara bilgi verilebilir.</p>
 
 <h2>Eski kapalı test kayıtları</h2>
-<p>Oyun Google Play'de yayına girmeden önce sitede bir kapalı test kayıt formu vardı. Oyun herkese açıldığı için formu kaldırdık. Formla bıraktığın e-posta adresi ve ad artık kullanılmaz; söz verdiğimiz gibi siliyoruz. Silindiğinden emin olmak istersen bize yazabilirsin.</p>
+<p>Oyun Google Play'de yayına girmeden önce sitede bir kapalı test kayıt formu vardı. Oyun herkese açıldığı için formu kaldırdık. Formla bırakılan e-posta adresleri ve adlar 24 Aralık 2026'da veritabanımızdan silindi. Sorun olursa bize yazabilirsin.</p>
 
 <h2 id="cerezler">Çerezler ve tarayıcıda saklanan bilgiler</h2>
 <p>Sitede reklam veya takip çerezi yoktur. Tarayıcının yerel hafızasında yalnızca şu küçük tercihler tutulur: müziği açıp kapattığın, açılış animasyonunu bu oturumda görüp görmediğin, ve çerez bildirimini kapattığın. Bu bilgileri tarayıcı ayarlarından istediğin zaman silebilirsin.</p>
@@ -63,7 +63,7 @@ PRIVACY = {
 <p>Information goes only to the services that run the site: GitHub (hosting), Cloudflare (visit counting) and Google (fonts). Their servers may be outside Turkey, which counts as a transfer abroad under KVKK article 9. We may give information to authorities if the law requires it.</p>
 
 <h2>Old closed test sign-ups</h2>
-<p>Before the game launched on Google Play, the site had a closed test sign-up form. Now that the game is public we have removed it. The email addresses and names left through the form are no longer used and, as promised, we are deleting them. If you want confirmation that yours is gone, just write to us.</p>
+<p>Before the game launched on Google Play, the site had a closed test sign-up form. Now that the game is public we have removed it. The email addresses and names left through the form were deleted from our database on 24 December 2026. If you have questions, you can write to us.</p>
 
 <h2 id="cerezler">Cookies and data stored in your browser</h2>
 <p>The site has no advertising or tracking cookies. Your browser's local storage only keeps a few small preferences: whether you turned the music on or off, whether you have seen the intro animation this session, and whether you dismissed the cookie notice. You can delete all of this in your browser settings at any time.</p>
