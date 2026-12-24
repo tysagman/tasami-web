@@ -3,7 +3,8 @@ build.py bu dosyayı okur; metni değiştirince  python3 src/build.py  çalışt
 Her sayfa: (adres, başlık, açıklama, gövde HTML'i). Gövdede {mail}, {home}, {game_privacy}, {terms}, {privacy} kullanılabilir.
 """
 
-UPDATED = {"tr": "12 Kasım 2026", "en": "12 November 2026"}
+UPDATED = {"tr": "24 Aralık 2026", "en": "24 December 2026"}  # gizlilik
+UPDATED_TERMS = {"tr": "12 Kasım 2026", "en": "12 November 2026"}  # kullanım koşulları
 
 PRIVACY = {
     "tr": ("gizlilik/", "Gizlilik politikası ve KVKK aydınlatma metni | Tasami",
@@ -15,12 +16,17 @@ PRIVACY = {
 <p>Tasami (kurucular Taha ve Sami). İletişim: <a href="mailto:{mail}">{mail}</a></p>
 
 <h2>Hangi verileri topluyoruz?</h2>
-<p>Sitede form, üyelik ya da hesap yoktur; senden ad, e-posta gibi bir bilgi istemeyiz.</p>
+<p>Sitede form, üyelik ya da hesap yoktur; senden ad, e-posta gibi bir bilgi istemeyiz. Aşağıdaki teknik bilgiler sen sayfayı açınca tarayıcın üzerinden, otomatik yolla oluşur.</p>
 <p><b>Ziyaret istatistikleri.</b> Sitenin kaç kişi tarafından ve hangi sayfalardan ziyaret edildiğini Cloudflare Web Analytics ile ölçeriz. Bu araç çerez kullanmaz, seni tanımlamaz ve ziyaretleri yalnızca toplu sayılar olarak gösterir.</p>
-<p><b>Sunucu kayıtları.</b> Site GitHub Pages üzerinde yayınlanır. GitHub, güvenlik amacıyla ziyaretçilerin IP adreslerini kısa süreli kaydedebilir. Yazı tipleri Google Fonts'tan yüklenir; bu sırada tarayıcın Google'a bağlanır.</p>
+<p><b>Sunucu kayıtları.</b> Site GitHub Pages üzerinde yayınlanır. GitHub, güvenlik amacıyla ziyaretçilerin IP adreslerini kısa süreli kaydedebilir. Yazı tipleri Google Fonts'tan yüklenir; bu sırada tarayıcın Google'a bağlanır ve Google IP adresini görür.</p>
+<p><b>Bize yazarsan.</b> {mail} adresine gönderdiğin e-postadaki adresini, adını ve yazdıklarını yalnızca sana cevap vermek için kullanırız.</p>
 
-<h2>Neden topluyoruz?</h2>
-<p>Ziyaret istatistiklerini yalnızca sitenin hangi bölümlerinin ilgi gördüğünü anlamak için kullanırız. Reklam ya da başka bir amaçla kullanmayız, kimseyle paylaşmayız.</p>
+<h2>Neden ve hangi hukuki sebeple topluyoruz?</h2>
+<p>Ziyaret istatistiklerini yalnızca sitenin hangi bölümlerinin ilgi gördüğünü anlamak için kullanırız. Reklam ya da başka bir amaçla kullanmayız, satmayız.</p>
+<p>Hukuki sebep, sitenin güvenli çalışması, ziyaretlerin çerezsiz sayılması ve bize yazılanlara cevap verilmesi için meşru menfaatimizdir (KVKK md. 5/2-f). Bir hakkını kullanmak için yazarsan başvurunu kanuni yükümlülüğümüz gereği işleriz (md. 5/2-ç).</p>
+
+<h2>Kimlere ve nereye aktarılır?</h2>
+<p>Bilgiler yalnızca siteyi çalıştıran hizmetlere gider: GitHub (sitenin yayınlanması), Cloudflare (ziyaret sayımı) ve Google (yazı tipleri). Bu şirketlerin sunucuları Türkiye dışında olabilir; bu, KVKK madde 9 kapsamında yurt dışına aktarım sayılır. Yasal zorunluluk olursa yetkili makamlara bilgi verilebilir.</p>
 
 <h2>Eski kapalı test kayıtları</h2>
 <p>Oyun Google Play'de yayına girmeden önce sitede bir kapalı test kayıt formu vardı. Oyun herkese açıldığı için formu kaldırdık. Formla bıraktığın e-posta adresi ve ad artık kullanılmaz; söz verdiğimiz gibi siliyoruz. Silindiğinden emin olmak istersen bize yazabilirsin.</p>
@@ -44,12 +50,17 @@ PRIVACY = {
 <p>Tasami (founders Taha and Sami). Contact: <a href="mailto:{mail}">{mail}</a></p>
 
 <h2>What we collect</h2>
-<p>The site has no forms, sign-ups or accounts; we never ask for your name, email or similar details.</p>
+<p>The site has no forms, sign-ups or accounts; we never ask for your name, email or similar details. The technical information below is created automatically through your browser when you open a page.</p>
 <p><b>Visit statistics.</b> We measure how many people visit the site and which pages they view with Cloudflare Web Analytics. It uses no cookies, does not identify you and only shows visits as totals.</p>
-<p><b>Server logs.</b> The site is hosted on GitHub Pages. GitHub may briefly log visitors' IP addresses for security. Fonts are loaded from Google Fonts, so your browser connects to Google while loading them.</p>
+<p><b>Server logs.</b> The site is hosted on GitHub Pages. GitHub may briefly log visitors' IP addresses for security. Fonts are loaded from Google Fonts, so your browser connects to Google, which sees your IP address, while loading them.</p>
+<p><b>If you write to us.</b> We use the address, name and message in emails sent to {mail} only to reply to you.</p>
 
-<h2>Why we collect it</h2>
-<p>We use visit statistics only to see which parts of the site people find interesting. We never use them for ads or any other purpose and never share them.</p>
+<h2>Why we collect it and on what legal basis</h2>
+<p>We use visit statistics only to see which parts of the site people find interesting. We never use them for ads or any other purpose and never sell them.</p>
+<p>The legal basis is our legitimate interest in running the site securely, counting visits without cookies and replying to messages (KVKK art. 5/2-f). If you write to use one of your rights, we process your request to meet our legal obligation (art. 5/2-ç).</p>
+
+<h2>Who receives it and where</h2>
+<p>Information goes only to the services that run the site: GitHub (hosting), Cloudflare (visit counting) and Google (fonts). Their servers may be outside Turkey, which counts as a transfer abroad under KVKK article 9. We may give information to authorities if the law requires it.</p>
 
 <h2>Old closed test sign-ups</h2>
 <p>Before the game launched on Google Play, the site had a closed test sign-up form. Now that the game is public we have removed it. The email addresses and names left through the form are no longer used and, as promised, we are deleting them. If you want confirmation that yours is gone, just write to us.</p>
