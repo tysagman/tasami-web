@@ -409,7 +409,7 @@ def subpage(group, L, index=True, heading=True):
         heading=f'<p class="kicker">Tasami</p><h1>{title.split(" | ")[0]}</h1>' if heading else "",
         body=body.format(mail=CONTACT, home=home, game_privacy=PLAY_URL + "gizlilik.html",
                          privacy="/" + pages.PRIVACY[L][0], terms="/" + pages.TERMS[L][0]),
-        updated=f'<p class="doc-upd">{t["updated_l"]}: {pages.UPDATED[L]}</p>' if heading else "",
+        updated=f'<p class="doc-upd">{t["updated_l"]}: {(pages.UPDATED_TERMS if group is pages.TERMS else pages.UPDATED)[L]}</p>' if heading else "",
         slogan=t["slogan"], rights=t["rights"], foot_links=foot_links(t), cookie=cookie(t))
     out = ROOT / path / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
