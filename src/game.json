@@ -1,10 +1,16 @@
 {
- "v": 872,
+ "v": 873,
  "version": "1.00",
  "quests": 220,
  "chapters": 6,
  "languages": 7,
  "changes": [
+  {
+   "v": 873,
+   "d": "2026-12-24",
+   "tr": "Yeni oyuna geçiyoruz! Kayıt kodunu ana menüdeki «Yeni oyuna geç»ten al ve sakla. Oyun artık yalnız bu cihazda kayıt tutuyor; hesap, sohbet ve sıralama kapandı.",
+   "en": "We are moving to a new game! Get your save code from “Move to the new game” in the main menu and store it. The game now saves only on this device; accounts, chat and rankings are closed."
+  },
   {
    "v": 872,
    "d": "2026-12-19",
@@ -16,12 +22,6 @@
    "d": "2026-12-11",
    "tr": "Maaşı ödenmediği için ayrılan kâhya ya da finans müdüründen sonra başvurularda İşe al ve Reddet düğmeleri yeniden çalışıyor.",
    "en": "After a steward or finance manager quits over unpaid wages, Hire and Reject on applications work again."
-  },
-  {
-   "v": 870,
-   "d": "2026-11-28",
-   "tr": "Dağ evinin üst katından artık rahatça inilir. Havuzda kenarın dışına yüzülmez. Hasan Dede'nin tarlasında römork dolunca traktör durmaz, ürün ambara ve çantaya gider; römorktaki tohumla da ekilir.",
-   "en": "You can now easily go down from the mountain house's upper floor. You can no longer swim outside the pool edge. On Grandpa Hasan's field the tractor keeps going when the trailer is full; produce goes to the barn and bag, and seeds in the trailer are used for planting."
   }
  ]
 }
