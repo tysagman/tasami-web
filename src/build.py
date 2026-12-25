@@ -65,7 +65,7 @@ UNITY_BEFORE = "koy-meydani"
 UNITY_AFTER = "u-meydan"
 # Unity sürümü Google Play'e çıkınca bunu True yapıp  python3 src/build.py  çalıştırın:
 # aşağıdaki STATUS metinleri "çok yakında"dan "yayında"ya döner.
-UNITY_LIVE = False
+UNITY_LIVE = True
 STATUS = {
     "tr": {
         False: {"badge": "Unity sürümü çok yakında Google Play'de",
